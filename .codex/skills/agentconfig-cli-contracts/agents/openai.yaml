@@ -1,0 +1,4 @@
+interface:
+  display_name: "CLI Contracts"
+  short_description: "Preserve command behavior and output contracts."
+  default_prompt: "Review this change for command behavior regressions and missing tests."

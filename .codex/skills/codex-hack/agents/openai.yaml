@@ -1,0 +1,4 @@
+interface:
+  display_name: "codex-hack Reference"
+  short_description: "Repository map and high-signal context for this project."
+  default_prompt: "Use this repository reference before making non-trivial code changes."

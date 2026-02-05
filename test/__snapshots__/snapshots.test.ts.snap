@@ -1,0 +1,409 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`snapshot outputs > hybrid outputs are stable > hybrid-mcp 1`] = `
+"{
+  "mcpServers": {
+    "playwright": {
+      "args": [
+        "@playwright/mcp"
+      ],
+      "command": "npx"
+    }
+  }
+}
+"
+`;
+
+exports[`snapshot outputs > mono outputs are stable > mono-agents 1`] = `
+"# AGENTS.md
+
+Baseline standard: 2026-02-05
+
+## Project overview
+Repository mono. Monorepo layout.
+
+## Commands
+- Install: \`pnpm install\`
+- Dev: \`pnpm dev\`
+- Test: \`pnpm test\`
+- Single test: \`pnpm test --run src/path/to/file.test.ts\`
+- Lint + typecheck: TODO
+- Fix lint: TODO
+- Build: \`pnpm build\`
+
+## Tech stack
+JSON 93%, YAML 7%
+
+## Code style
+- Use strict typing and prefer explicit interfaces for shared object shapes.
+- Keep modules small and use named exports for reusable utilities.
+- TODO: Confirm linting and formatting conventions for this repository.
+
+## Architecture
+- Monorepo detected from workspace markers.
+- TODO: Document architecture boundaries and module ownership.
+
+## Codex app threads
+- Treat Codex chat threads as decision artifacts for non-trivial changes.
+- Capture thread title/URL, decisions, touched files, and validation runs.
+- Use \`docs/codex-thread-ledger.md\` as the canonical decision log.
+"
+`;
+
+exports[`snapshot outputs > registry candidates snapshots include scoring and reasons > single-ts-registry-suggestions 1`] = `[]`;
+
+exports[`snapshot outputs > single-ts outputs are stable > single-ts-agent-doc-paths 1`] = `
+[
+  "AGENTS.md",
+  "src/AGENTS.md",
+  "docs/codex-thread-ledger.md",
+]
+`;
+
+exports[`snapshot outputs > single-ts outputs are stable > single-ts-agents 1`] = `
+"# AGENTS.md
+
+Baseline standard: 2026-02-05
+
+## Project overview
+Repository single-ts. Single-package layout.
+
+## Commands
+- Install: \`pnpm install\`
+- Dev: \`pnpm dev\`
+- Test: \`pnpm test\`
+- Single test: \`pnpm test --run src/path/to/file.test.ts\`
+- Lint + typecheck: \`pnpm check\`
+- Fix lint: TODO
+- Build: \`pnpm build\`
+
+## Tech stack
+JSON 85%, TypeScript 15%
+
+## Code style
+- Use strict typing and prefer explicit interfaces for shared object shapes.
+- Keep modules small and use named exports for reusable utilities.
+- TODO: Confirm linting and formatting conventions for this repository.
+
+## Architecture
+- Single package project detected from root manifests.
+- Framework hints: vite.
+
+## Codex app threads
+- Treat Codex chat threads as decision artifacts for non-trivial changes.
+- Capture thread title/URL, decisions, touched files, and validation runs.
+- Use \`docs/codex-thread-ledger.md\` as the canonical decision log.
+"
+`;
+
+exports[`snapshot outputs > single-ts outputs are stable > single-ts-mcp 1`] = `
+"{
+  "mcpServers": {
+    "postgres": {
+      "args": [
+        "-y",
+        "@bytebase/dbhub",
+        "--dsn",
+        "\${DATABASE_URL}"
+      ],
+      "command": "npx"
+    }
+  }
+}
+"
+`;
+
+exports[`snapshot outputs > single-ts outputs are stable > single-ts-skills 1`] = `
+[
+  {
+    "content": "---
+name: single-ts
+description: Repository reference skill for single-ts. Use when implementing, reviewing, refactoring, or debugging code in this repository.
+---
+# Project Reference
+
+Use this skill when making changes in single-ts.
+
+## What to read first
+- Read references/summary.md for project metadata.
+- Read references/tech-stack.md for stack and language signals.
+- Read references/project-st",
+    "path": ".codex/skills/single-ts/SKILL.md",
+  },
+  {
+    "content": "# Summary
+
+- Project: single-ts
+- Root: /Users/aaryanmittal/codex-hack/test/fixtures/single-ts
+- Monorepo: no
+- Package manager: pnpm
+- Dependencies: 2
+- Frameworks: vite
+",
+    "path": ".codex/skills/single-ts/references/summary.md",
+  },
+  {
+    "content": "# Project Structure
+
+- package.json
+- src/index.ts
+",
+    "path": ".codex/skills/single-ts/references/project-structure.md",
+  },
+  {
+    "content": "# Tech Stack
+
+## Technologies
+- TODO: No technologies detected from manifests.
+
+## Languages
+- JSON: 85.19%
+- TypeScript: 14.81%
+",
+    "path": ".codex/skills/single-ts/references/tech-stack.md",
+  },
+  {
+    "content": "interface:
+  display_name: "single-ts Reference"
+  short_description: "Repository map and high-signal context for this project."
+  default_prompt: "Use this repository reference before making non-trivial code changes."
+",
+    "path": ".codex/skills/single-ts/agents/openai.yaml",
+  },
+  {
+    "content": "---
+name: project-conventions
+description: Project coding conventions for this repository. Use when writing new code, reviewing pull requests, refactoring modules, or updating generated outputs.
+---
+# Project Conventions
+
+## TypeScript and modules
+- Use strict TypeScript settings and avoid \`any\` in exported APIs.
+- Prefer named exports and small modules with clear responsibilities.
+
+## Testing and",
+    "path": ".codex/skills/project-conventions/SKILL.md",
+  },
+  {
+    "content": "# Summary
+
+- Project: single-ts
+- Root: /Users/aaryanmittal/codex-hack/test/fixtures/single-ts
+- Monorepo: no
+- Package manager: pnpm
+- Dependencies: 2
+- Frameworks: vite
+",
+    "path": ".codex/skills/project-conventions/references/summary.md",
+  },
+  {
+    "content": "# Commands
+
+- Install: \`pnpm install\`
+- Dev: \`pnpm dev\`
+- Test: \`pnpm test\`
+- Single test: \`pnpm test --run src/path/to/file.test.ts\`
+- Lint + typecheck: \`pnpm check\`
+- Fix lint: TODO
+- Build: \`pnpm build\`
+",
+    "path": ".codex/skills/project-conventions/references/commands.md",
+  },
+  {
+    "content": "interface:
+  display_name: "Project Conventions"
+  short_description: "Coding standards and workflow guardrails for this repository."
+  default_prompt: "Apply these conventions while implementing or reviewing changes."
+",
+    "path": ".codex/skills/project-conventions/agents/openai.yaml",
+  },
+  {
+    "content": "---
+name: agentconfig-registry-triage
+description: Diagnose MCP registry candidate misses, low-confidence scoring, and registry offline fallback behavior in this repository.
+---
+# Agentconfig Registry Triage
+
+Use this skill when registry suggestions are missing, noisy, or unexpectedly auto-added.
+
+## Workflow
+- Reproduce with \`--verbose\` and collect registry candidates and warnings.
+- Check score ",
+    "path": ".codex/skills/agentconfig-registry-triage/SKILL.md",
+  },
+  {
+    "content": "# Registry Debug Checklist
+
+- Confirm dependency appears in \`analysis.unmatchedDependencies\`.
+- Validate registry candidate score and reasons.
+- Ensure \`config\` exists before auto-add.
+- Verify name collision warnings remain non-fatal.
+- Verify JSON/text output surfaces candidate details.
+",
+    "path": ".codex/skills/agentconfig-registry-triage/references/registry-debug-checklist.md",
+  },
+  {
+    "content": "interface:
+  display_name: "Registry Triage"
+  short_description: "Debug MCP registry scoring and fallback behavior."
+  default_prompt: "Investigate why MCP registry candidate selection looks incorrect."
+tool_dependencies:
+  - type: "mcp"
+    value: "postgres"
+    description: "MCP server \\"postgres\\" used by this workflow"
+",
+    "path": ".codex/skills/agentconfig-registry-triage/agents/openai.yaml",
+  },
+  {
+    "content": "---
+name: agentconfig-skill-authoring
+description: Create or update generated skills with strict frontmatter constraints, clear trigger descriptions, and deterministic references for Codex-compatible skill execution.
+---
+# Agentconfig Skill Authoring
+
+Use this skill when modifying generated SKILL.md files or skill metadata.
+
+## Rules
+- Keep frontmatter \`name\` single-line and <= 100 characters.
+- K",
+    "path": ".codex/skills/agentconfig-skill-authoring/SKILL.md",
+  },
+  {
+    "content": "# Skill Constraints
+
+- Required fields: \`name\`, \`description\`.
+- Skills should be deterministic and repository-specific.
+- Avoid autogenerated fluff; keep instructions operational.
+- Use \`agents/openai.yaml\` when metadata output is enabled.
+",
+    "path": ".codex/skills/agentconfig-skill-authoring/references/skill-spec.md",
+  },
+  {
+    "content": "interface:
+  display_name: "Skill Authoring"
+  short_description: "Author strict, trigger-safe, Codex-compatible skills."
+  default_prompt: "Refine generated skill metadata and instructions for quality and trigger precision."
+",
+    "path": ".codex/skills/agentconfig-skill-authoring/agents/openai.yaml",
+  },
+  {
+    "content": "---
+name: agentconfig-cli-contracts
+description: Protect command-level behavior for init, skills, mcp, agents, and doctor commands, including dry-run, force, and exit-code contracts.
+---
+# Agentconfig CLI Contracts
+
+Use this skill when changing command options, outputs, or run behavior.
+
+## Contract checks
+- Preserve deterministic dry-run output shape.
+- Preserve non-interactive conflict behavior ",
+    "path": ".codex/skills/agentconfig-cli-contracts/SKILL.md",
+  },
+  {
+    "content": "# CLI Contract Notes
+
+- \`init\` generates mcp + agents + skills.
+- \`skills\` only generates skills files.
+- \`doctor\` reports environment and target health.
+- JSON output must include warnings/suggestions/plans fields.
+",
+    "path": ".codex/skills/agentconfig-cli-contracts/references/cli-contracts.md",
+  },
+  {
+    "content": "interface:
+  display_name: "CLI Contracts"
+  short_description: "Preserve command behavior and output contracts."
+  default_prompt: "Review this change for command behavior regressions and missing tests."
+",
+    "path": ".codex/skills/agentconfig-cli-contracts/agents/openai.yaml",
+  },
+  {
+    "content": "---
+name: agentconfig-snapshot-maintenance
+description: Maintain fixture and snapshot consistency for generators and integration tests after analyzer, command, or writer changes.
+---
+# Agentconfig Snapshot Maintenance
+
+Use this skill when generated outputs or fixtures change.
+
+## Workflow
+- Run full test suite and identify snapshot deltas.
+- Verify each snapshot change corresponds to intended beha",
+    "path": ".codex/skills/agentconfig-snapshot-maintenance/SKILL.md",
+  },
+  {
+    "content": "# Snapshot Workflow
+
+- Reproduce snapshot changes with a clean test run.
+- Validate ordering and hash stability.
+- Update snapshots only after behavior-level review.
+- Confirm \`npm run test\` passes before merging.
+",
+    "path": ".codex/skills/agentconfig-snapshot-maintenance/references/snapshot-workflow.md",
+  },
+  {
+    "content": "interface:
+  display_name: "Snapshot Maintenance"
+  short_description: "Keep generator snapshots deterministic and reviewable."
+  default_prompt: "Update and validate snapshot outputs for this repository."
+",
+    "path": ".codex/skills/agentconfig-snapshot-maintenance/agents/openai.yaml",
+  },
+]
+`;
+
+exports[`snapshot outputs > skills layout matrix is stable > single-ts-layout-agents 1`] = `
+[
+  ".agents/skills/project-conventions/SKILL.md",
+  ".agents/skills/project-conventions/references/commands.md",
+  ".agents/skills/project-conventions/references/summary.md",
+  ".agents/skills/single-ts/SKILL.md",
+  ".agents/skills/single-ts/references/project-structure.md",
+  ".agents/skills/single-ts/references/summary.md",
+  ".agents/skills/single-ts/references/tech-stack.md",
+]
+`;
+
+exports[`snapshot outputs > skills layout matrix is stable > single-ts-layout-claude 1`] = `
+[
+  ".claude/skills/project-conventions/SKILL.md",
+  ".claude/skills/project-conventions/references/commands.md",
+  ".claude/skills/project-conventions/references/summary.md",
+  ".claude/skills/single-ts/SKILL.md",
+  ".claude/skills/single-ts/references/project-structure.md",
+  ".claude/skills/single-ts/references/summary.md",
+  ".claude/skills/single-ts/references/tech-stack.md",
+]
+`;
+
+exports[`snapshot outputs > skills layout matrix is stable > single-ts-layout-codex 1`] = `
+[
+  ".codex/skills/project-conventions/SKILL.md",
+  ".codex/skills/project-conventions/references/commands.md",
+  ".codex/skills/project-conventions/references/summary.md",
+  ".codex/skills/single-ts/SKILL.md",
+  ".codex/skills/single-ts/references/project-structure.md",
+  ".codex/skills/single-ts/references/summary.md",
+  ".codex/skills/single-ts/references/tech-stack.md",
+]
+`;
+
+exports[`snapshot outputs > skills layout matrix is stable > single-ts-layout-dual 1`] = `
+[
+  ".agents/skills/project-conventions/SKILL.md",
+  ".agents/skills/project-conventions/references/commands.md",
+  ".agents/skills/project-conventions/references/summary.md",
+  ".agents/skills/single-ts/SKILL.md",
+  ".agents/skills/single-ts/references/project-structure.md",
+  ".agents/skills/single-ts/references/summary.md",
+  ".agents/skills/single-ts/references/tech-stack.md",
+  ".codex/skills/project-conventions/SKILL.md",
+  ".codex/skills/project-conventions/references/commands.md",
+  ".codex/skills/project-conventions/references/summary.md",
+  ".codex/skills/single-ts/SKILL.md",
+  ".codex/skills/single-ts/references/project-structure.md",
+  ".codex/skills/single-ts/references/summary.md",
+  ".codex/skills/single-ts/references/tech-stack.md",
+]
+`;

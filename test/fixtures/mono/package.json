@@ -1,0 +1,10 @@
+{
+  "name": "mono",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "test": "vitest run"
+  }
+}

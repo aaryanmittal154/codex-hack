@@ -1,0 +1,4 @@
+interface:
+  display_name: "Registry Triage"
+  short_description: "Debug MCP registry scoring and fallback behavior."
+  default_prompt: "Investigate why MCP registry candidate selection looks incorrect."

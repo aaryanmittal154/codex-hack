@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Authoring"
+  short_description: "Author strict, trigger-safe, Codex-compatible skills."
+  default_prompt: "Refine generated skill metadata and instructions for quality and trigger precision."

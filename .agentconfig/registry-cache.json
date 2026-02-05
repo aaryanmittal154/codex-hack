@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "entries": {
+    "1:3:commander": {
+      "fetchedAt": 1770326701579,
+      "candidates": [
+        {
+          "dependency": "commander",
+          "serverName": "desktop-commander",
+          "packageIdentifier": "@wonderwhy-er/desktop-commander",
+          "transport": "stdio",
+          "environmentVariables": [],
+          "config": {
+            "type": "stdio",
+            "command": "npx",
+            "args": [
+              "-y",
+              "@wonderwhy-er/desktop-commander"
+            ]
+          },
+          "score": 0.9,
+          "reasons": [
+            "package identifier matches dependency",
+            "server name overlaps dependency",
+            "preferred transport stdio",
+            "no required environment variables"
+          ]
+        }
+      ]
+    },
+    "1:3:@vercel/frameworks": {
+      "fetchedAt": 1770326701579,
+      "candidates": []
+    },
+    "1:3:@types/node": {
+      "fetchedAt": 1770326701579,
+      "candidates": []
+    },
+    "1:3:@specfy/stack-analyser": {
+      "fetchedAt": 1770326701579,
+      "candidates": []
+    },
+    "1:3:openai": {
+      "fetchedAt": 1770326701579,
+      "candidates": [
+        {
+          "dependency": "openai",
+          "serverName": "adamamer20-paper-search-mcp-openai",
+          "packageIdentifier": "ai.smithery/adamamer20-paper-search-mcp-openai",
+          "transport": "http",
+          "environmentVariables": [],
+          "config": {
+            "type": "http",
+            "url": "https://server.smithery.ai/@adamamer20/paper-search-mcp-openai/mcp"
+          },
+          "score": 0.9,
+          "reasons": [
+            "package identifier matches dependency",
+            "server name overlaps dependency",
+            "preferred transport http",
+            "no required environment variables"
+          ]
+        },
+        {
+          "dependency": "openai",
+          "serverName": "aicastle-school-openai-api-agent-project",
+          "packageIdentifier": "ai.smithery/aicastle-school-openai-api-agent-project",
+          "transport": "http",
+          "environmentVariables": [],
+          "config": {
+            "type": "http",
+            "url": "https://server.smithery.ai/@aicastle-school/openai-api-agent-project/mcp"
+          },
+          "score": 0.9,
+          "reasons": [
+            "package identifier matches dependency",
+            "server name overlaps dependency",
+            "preferred transport http",
+            "no required environment variables"
+          ]
+        },
+        {
+          "dependency": "openai",
+          "serverName": "openai-tools",
+          "packageIdentifier": "ai.com.mcp/openai-tools",
+          "transport": "http",
+          "environmentVariables": [],
+          "config": {
+            "type": "http",
+            "url": "https://openai-tools.run.mcp.com.ai/mcp"
+          },
+          "score": 0.9,
+          "reasons": [
+            "package identifier matches dependency",
+            "server name overlaps dependency",
+            "preferred transport http",
+            "no required environment variables"
+          ]
+        }
+      ]
+    },
+    "1:3:tsx": {
+      "fetchedAt": 1770326701579,
+      "candidates": []
+    },
+    "1:3:package-manager-detector": {
+      "fetchedAt": 1770326701579,
+      "candidates": []
+    },
+    "1:3:linguist-js": {
+      "fetchedAt": 1770326701579,
+      "candidates": []
+    },
+    "1:3:typescript": {
+      "fetchedAt": 1770326701579,
+      "candidates": [
+        {
+          "dependency": "typescript",
+          "serverName": "devbrother2024-typescript-mcp-server-boilerplate",
+          "packageIdentifier": "ai.smithery/devbrother2024-typescript-mcp-server-boilerplate",
+          "transport": "http",
+          "environmentVariables": [],
+          "config": {
+            "type": "http",
+            "url": "https://server.smithery.ai/@devbrother2024/typescript-mcp-server-boilerplate/mcp"
+          },
+          "score": 0.9,
+          "reasons": [
+            "package identifier matches dependency",
+            "server name overlaps dependency",
+            "preferred transport http",
+            "no required environment variables"
+          ]
+        }
+      ]
+    },
+    "1:3:smol-toml": {
+      "fetchedAt": 1770326701579,
+      "candidates": []
+    },
+    "1:3:vitest": {
+      "fetchedAt": 1770326701579,
+      "candidates": []
+    },
+    "1:3:yaml": {
+      "fetchedAt": 1770326701579,
+      "candidates": []
+    }
+  }
+}

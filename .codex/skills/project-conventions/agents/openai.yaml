@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Conventions"
+  short_description: "Coding standards and workflow guardrails for this repository."
+  default_prompt: "Apply these conventions while implementing or reviewing changes."

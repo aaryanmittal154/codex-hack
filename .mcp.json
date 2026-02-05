@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "adamamer20-paper-search-mcp-openai": {
+      "type": "http",
+      "url": "https://server.smithery.ai/@adamamer20/paper-search-mcp-openai/mcp"
+    },
+    "desktop-commander": {
+      "args": [
+        "-y",
+        "@wonderwhy-er/desktop-commander"
+      ],
+      "command": "npx"
+    },
+    "devbrother2024-typescript-mcp-server-boilerplate": {
+      "type": "http",
+      "url": "https://server.smithery.ai/@devbrother2024/typescript-mcp-server-boilerplate/mcp"
+    }
+  }
+}

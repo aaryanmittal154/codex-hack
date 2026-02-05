@@ -1,0 +1,7 @@
+{
+  "name": "@mono/api",
+  "private": true,
+  "dependencies": {
+    "redis": "4.0.0"
+  }
+}

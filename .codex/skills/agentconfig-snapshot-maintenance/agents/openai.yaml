@@ -1,0 +1,4 @@
+interface:
+  display_name: "Snapshot Maintenance"
+  short_description: "Keep generator snapshots deterministic and reviewable."
+  default_prompt: "Update and validate snapshot outputs for this repository."

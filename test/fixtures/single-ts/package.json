@@ -1,0 +1,14 @@
+{
+  "name": "single-ts",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "test": "vitest run",
+    "build": "vite build",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "pg": "^8.0.0",
+    "vite": "^5.0.0"
+  }
+}

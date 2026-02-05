@@ -1,0 +1,11 @@
+{
+  "name": "hybrid-py-js",
+  "private": true,
+  "scripts": {
+    "test": "pytest",
+    "build": "echo build"
+  },
+  "dependencies": {
+    "playwright": "1.0.0"
+  }
+}
